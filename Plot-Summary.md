@@ -1,3 +1,5 @@
 The story begins when Porfiro runs away to be a magician. He's always talked about doing this, so people let him leave without question, assuming he's joking. Soon after, he meets Cornelia. She at first appears to be an old statue on a high balcony. A small crowd has gathered, assuming she is an artifact from the magical past.
 
-With help from the crowd, Porfiro gets on the fire escape and climbs up to investigate her. She stands up, scares away the crowd, and gives him a royal chewing out.
+With help from the crowd, Porfiro gets on the fire escape and climbs up to investigate her. She stands up, scares away the crowd, and gives him a royal chewing out. Porfiro, eager to get away, takes the first opportunity to get to the other side of town. He takes up residence at the large university he finds there (without becoming a student).
+
+He survives for a little staying up all night "studying," sleeping in classes, and eating at large parties. However, midterms start shortly after he arrives, so parties stop for about a week. Unable to score free food inconspicuously, he sneaks into a faculty lounge and tries to steal from a vending machine. Antigone catches him and buys him a few things at great cost to herself (though he doesn't know that).
