@@ -1,0 +1,1 @@
+Antigone is a grad student at the university. She's constantly on the edge of losing funding because she wants to "do real work" instead of following the directions given with grants. Her current research project is dispelling The Cloud.
