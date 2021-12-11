@@ -1,0 +1,1 @@
+The story takes place on a floating city in the sky. It is currently stuck above a hot desert, which keeps many historically useful crops from growing. Some years ago, a thick vapor was released into the atmosphere around the island and has never dispersed or thinned. It is called The Cloud. It blocks all direct sunlight and is a dismal brownish grey color.
