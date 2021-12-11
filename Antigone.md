@@ -1,1 +1,5 @@
-Antigone is a grad student at the university. She's constantly on the edge of losing funding because she wants to "do real work" instead of following the directions given with grants. Her current research project is dispelling The Cloud.
+Antigone is a young grad student in physics at the university. She often loses funding because she wants to "do real work" instead of following the directions given with grants. Her current research project is dispelling The Cloud. This project is open to undergraduates joining for course credit. She lives in a small apartment near campus, which is poorly insulated and sparsely furnished. She's often food insecure and depends heavily on the university's amenities. Nevertheless, she is always presentable and has excellent self control. She owns a stock of cheap, long-expired cosmetics that she reapplies every time someone important comes into the room.
+
+At the beginning of the story, she is working alone on her project. It quickly expands and she enjoys the first stable job she's had in her career.
+
+Antigone is highly conscientious and harbors resent toward most of the university staff for pursuing flashy projects and money magnets. She acts very entitled toward the undergrads and expects them to help if given the opportunity. 
