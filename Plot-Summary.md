@@ -1,0 +1,3 @@
+The story begins when Porfiro runs away to be a magician. He's always talked about doing this, so people let him leave without question, assuming he's joking. Soon after, he meets Cornelia. She at first appears to be an old statue on a high balcony. A small crowd has gathered, assuming she is an artifact from the magical past.
+
+With help from the crowd, Porfiro gets on the fire escape and climbs up to investigate her. She stands up, scares away the crowd, and gives him a royal chewing out.
