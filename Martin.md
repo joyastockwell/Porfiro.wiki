@@ -4,4 +4,4 @@ There is a lot of decaying infrastructure that Cornelia used to maintain with ma
 
 Martin first appears in Cornelia's story because, every generation, she seeks out the best magician to see if they can help her. She befriends him and ChangTeng; pretty soon, he and ChangTeng more or less take Cornelia in. Cornelia helps them research by going to dangerous places and Martin often quizzes her (unfruitfully) about the past.
 
-After the success of Porfiro's first quest, Cornelia recommends Porfiro to Martin and ChangTeng, who have been looking for an assistant. (Most people don't really want to work with a janitor.)
+Cornelia recommends Porfiro to Martin and ChangTeng, who have been looking for an assistant. (Most people don't really want to work with a janitor.)
