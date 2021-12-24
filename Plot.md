@@ -12,5 +12,5 @@ Porfiro is saddled with a massive workload from the first day, as Antigone expec
 
 The next day at work, Porfiro drains all his ego in the first half of the day. He has to restore it by talking with Antigone. She reveals that she's worked for a long time trying to publish papers, but needs to get positive results in popular fields in order to do so. She feels at once let down and hopeful about the forward march of science.
 
-On the way home, ChangTeng stops you in the hallway. She apologizes on behalf of Cornelia. This entails explaining who Cornelia is, which ChangTeng does briefly: "The woman in the blue dress you met on the way to the university." Much of Cornelia's story is a secret to Porfiro. I don't think I'll let him discover that she can't perform magic or that she's immortal.
+On the way home, ChangTeng stops you in the hallway. She apologizes on behalf of Cornelia. This entails explaining who Cornelia is, which ChangTeng does briefly: "The woman in the blue dress you met on the way to the university." Much of Cornelia's story is a secret to Porfiro. I don't think I'll let him discover that she can't perform magic or that she's immortal. Porfiro is jarred by this and has to use up ego at a steep rate if he wants to find out more. 
 
