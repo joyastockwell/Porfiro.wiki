@@ -2,6 +2,6 @@ Antigone is a young grad student in physics at the university. She often loses f
 
 At the beginning of the story, she is working alone on her project and needs a grader. Her project quickly expands and she enjoys the first stable job she's had in her career.
 
-Antigone is highly conscientious and harbors resent toward most of the university staff for pursuing flashy projects and money magnets. She acts very entitled toward the undergrads and expects them to help if given the opportunity, basically no matter the cost. Her idealism has caused her to sacrifice a lot of her time for several unpublished papers about the cloud. (They were all quite good, but everyone else is pretty resigned about the cloud, and all her results were negative, too.) She's quite angry about this, which manifests in a general prickliness toward the faculty. She's embarrassed that she's not above this emotionality and strives (sometimes unsuccessfully) to be polite to everyone.
+Antigone is highly conscientious and harbors resent toward most of the university staff for pursuing flashy projects and money magnets. She acts very entitled toward the undergrads and expects them to help if given the opportunity, basically no matter the cost. Her idealism has caused her to sacrifice a lot of her time for several projects involving magic. She sees potential in magic, but most people view magic with a lot of pessimism. These papers went unpublished because her results were pretty subtle.
 
-She thinks of herself as a tragic character and casts her eventual engagement in fraud as an inevitable defeat.
+We meet her at the beginning of disillusionment. She eventually comes to think of herself as a tragic character and casts her engagement in fraud as an inevitable defeat.
