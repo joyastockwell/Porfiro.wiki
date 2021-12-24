@@ -1,3 +1,5 @@
+#Magic
+
 I never really decided how the system of magic would work, except that you had to interface with a computer in order to use it. This computer has been breaking down slowly over the years and, by the time the story starts, is really pretty buggy.
 
 People can interface with it by talking, moving, and manipulating "magical" substances. When Cornelia first meets the magician, he says a magic word that breaks the filament in an overhead light, then waves his hand to restore it. To become immortal, Cornelia drinks "the waters of the fountain of eternal youth," which I always imagined as a nasty chemical sludge (though it smells like violets, as in most of the myths). Cornelia can't do magic, but any normal person can. Most people just don't because it's risky and low-reward.
@@ -11,3 +13,9 @@ The magician recognizes her by her clothing, which appear in an old painting he 
 We can change this so Cornelia change her appearance, but I think restricting her plays to our advantage. We can get Porfiro into nasty situations while she's not there. If she can disguise herself, we'll have to think of some other reason that Porfiro runs around in dangerous places without her there to solve all his problems.
 
 And, of course, I think it's really exciting to be able to pull out someone instantly recognizable as a magician from the distant past for dramatic entrances. But, if she just wears regular clothes, why wouldn't they have degraded over time?
+
+# Ego
+
+Ego is essentially Porfiro's HP. He has a bar on the bottom of the screen that starts out full. When he does difficult or boring tasks, such as grading or dealing with mean people, the bar empties out. He fills it back up by talking with friends and playing minigames. We can force Porfiro to have a particular conversation by depleting his ego with a large workload right before the opportunity to have the conversation arises.
+
+Ego depletion's dubious status in the scientific community can be discussed with NPCs. Porfiro thinks ego depletion doesn't exist.
