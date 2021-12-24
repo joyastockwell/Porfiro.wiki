@@ -1,4 +1,4 @@
-#Magic
+# Magic
 
 I never really decided how the system of magic would work, except that you had to interface with a computer in order to use it. This computer has been breaking down slowly over the years and, by the time the story starts, is really pretty buggy.
 
