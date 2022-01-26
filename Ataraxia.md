@@ -1,0 +1,1 @@
+Ataraxia is Martin's computer. Its sound effects are treated as lines of dialogue. I anthropomorphize it a lot and it has a bad attitude. You usually have to convince it to cooperate even if you've done everything right.
