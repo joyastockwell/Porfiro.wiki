@@ -18,7 +18,9 @@ Rosario answers the door, getting his name and not giving hers. She appears surr
 
 He comes inside to see a small party of magicians (including Cornelia, but he can't tell) gathered around their table. They seem friendly and relaxed. Martin waves to them, then takes you into a back room.
 
-Porfiro is saddled with a massive workload from the first day, as Antigone expects him to help with research as well as grade. This leaves him bored and tired, so he visits Martin on his way home. He finds Martin's house completely packed with previously inanimate objects that are now basically pets. Animation is a pretty common magic spell, but people don't always take care of the things they animate. If Porfiro converses with ChangTeng at this point, she'll tell him she's not sure if they have souls, but takes care of them for the same reason she tries to be nice to dogs. She quotes Ecclesiastes 3:21b. Martin shows you his computer, which is named Ataraxia, and contains mini games.
+
+
+If Porfiro converses with ChangTeng at this point, she'll tell him she's not sure if they have souls, but takes care of them for the same reason she tries to be nice to dogs. She quotes Ecclesiastes 3:21b.
 
 The next day at work, Porfiro drains all his ego in the first half of the day. He has to restore it by talking with Antigone. She reveals that she's worked for a long time trying to publish papers, but needs to get positive results in popular fields in order to do so. She feels at once let down and hopeful about the forward march of science.
 
