@@ -14,7 +14,7 @@ Cornelia, seeing this interaction from a distance, finds that she is ashamed to 
 
 I won't make the player go through this, but: Porfiro fills out the paperwork to move there and to work for Antigone. I'm not sure how I'll show the time skip, but the game resumes with Porfiro visiting Martin on the day he "moves" in. Moving for him basically consists of walking into his new room; he has no posessions.
 
-
+Rosario answers the door, getting his name and not giving hers. She appears surrounded by her animated familiars.
 
 Porfiro is saddled with a massive workload from the first day, as Antigone expects him to help with research as well as grade. This leaves him bored and tired, so he visits Martin on his way home. He finds Martin's house completely packed with previously inanimate objects that are now basically pets. Animation is a pretty common magic spell, but people don't always take care of the things they animate. If Porfiro converses with ChangTeng at this point, she'll tell him she's not sure if they have souls, but takes care of them for the same reason she tries to be nice to dogs. She quotes Ecclesiastes 3:21b. Martin shows you his computer, which is named Ataraxia, and contains mini games.
 
